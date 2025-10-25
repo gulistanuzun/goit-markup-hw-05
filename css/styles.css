@@ -345,6 +345,30 @@ a {
   color: rgba(46, 47, 66, 0.4);
 }
 
+.check-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.check-box {
+  width: 16px;
+  height: 16px;
+  border: 1px solid rgba(46, 47, 66, 0.4);
+  border-radius: 2px;
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  transition: all 0.2s ease;
+}
+
+.check-input:checked + .check-box {
+  background-image: url("../images/tick.svg");
+  background-color: #404bbf;
+}
+
 .vision {
   display: flex;
   align-items: center;
